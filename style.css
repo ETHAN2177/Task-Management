@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+    min-height: 100vh;
+}
+
+header {
+    background: #ffffff;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.task-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading span {
+    color: #777;
+    font-size: 14px;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+.task-info {
+    flex: 1;
+}
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-meta {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    color: #777;
+}
+
+.task-status {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.completed {
+    color: #16a34a;
+}
+
+.pending {
+    color: #d97706;
+}
+
+.priority {
+    padding: 4px 8px;
+    border-radius: 5px;
+    background: #f1f5f9;
+}
+
+.cancel-btn {
+    padding: 11px 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #333;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+.cancel-btn[hidden] {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .task-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .task-actions {
+        justify-content: flex-end;
+    }
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-form input,
+.task-form select {
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    min-width: 0;
+}
+
+.task-form input {
+    flex: 1;
+}
+
+.task-form button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task-form button:hover {
+    background: #1d4ed8;
+}
+.toggle-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.toggle-btn:hover {
+    background: #1d4ed8;
+}
+
+.task-filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.edit-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #f59e0b;
+    color: white;
+    cursor: pointer;
+}
+.delete-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #dc2626;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.app-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.app-heading h1 {
+  margin: 0;
+}
+
+.app-heading p {
+  margin-top: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .app-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .studio-brand {
+    position: static;
+    justify-content: center;
+  }
+
+  .studio-brand img {
+    width: 120px;
+  }
+}@media (max-width: 600px) {
+  .app-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .studio-brand {
+    position: static;
+    justify-content: center;
+  }
+}
+@media (max-width: 500px) {
+    .task-form {
+        flex-direction: column;
+    }
+}
